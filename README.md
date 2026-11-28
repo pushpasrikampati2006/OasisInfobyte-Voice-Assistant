@@ -3,7 +3,7 @@
 ### Python Programming Internship - Task 1
 
 **Company:** Oasis Infobyte  
-**Intern:** Pushpa Sri Kampati  
+**Intern:** KAMPATI PUSHPASRI
 **Domain:** Python Programming
 
 ---
